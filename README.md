@@ -187,9 +187,9 @@ Adjust branch, deployment steps, and credentials for your environment.
 
 ## Screenshots
 
-![Preview 1](https://github.com/ni2-vsv11/DailyFruits/assets/81226571/02a04d3c-1fc9-418c-b231-639f6525d07e)
-![Preview 2](https://github.com/ni2-vsv11/DailyFruits/assets/81226571/24c4451b-43a6-4c23-a78a-786eab4303b0)
-![Preview 3](https://github.com/ni2-vsv11/DailyFruits/assets/81226571/93c1baeb-326c-450f-867e-a883900a6644)
+![Preview 1](https://github.com/jaygajera17/E-commerce-project-springBoot/assets/81226571/02a04d3c-1fc9-418c-b231-639f6525d07e)
+![Preview 2](https://github.com/jaygajera17/E-commerce-project-springBoot/assets/81226571/24c4451b-43a6-4c23-a78a-786eab4303b0)
+![Preview 3](https://github.com/jaygajera17/E-commerce-project-springBoot/assets/81226571/93c1baeb-326c-450f-867e-a883900a6644)
 
 ## Roadmap
 
@@ -211,15 +211,7 @@ demo video: https://youtu.be/c6WWdINWSlI
 If this project helped you, please consider giving it a star on GitHub.
 Your support helps improve visibility and motivates future maintenance.
 
-## Star History
 
-<a href="https://www.star-history.com/?repos=ni2-vsv11%2FDailyFruits&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ni2-vsv11/DailyFruits&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ni2-vsv11/DailyFruits&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ni2-vsv11/DailyFruits&type=date&legend=top-left" />
- </picture>
-</a>
 
 ## Contributor
 
